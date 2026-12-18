@@ -2,7 +2,7 @@
 name: "🔧 Chore"
 about: 빌드/설정/문서 등 기능 외 작업
 title: "[chore] "
-labels: chore
+type: Task
 assignees: ''
 ---
 

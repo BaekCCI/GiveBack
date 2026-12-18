@@ -2,7 +2,7 @@
 name: "✨ Feature"
 about: 새로운 기능 제안 또는 구현
 title: "[feat] "
-labels: feat
+type: Feature
 assignees: ''
 ---
 

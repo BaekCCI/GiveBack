@@ -2,7 +2,7 @@
 name: "♻️ Refactor"
 about: 동작 변경 없는 코드 구조 개선
 title: "[refactor] "
-labels: refactor
+type: Task
 assignees: ''
 ---
 

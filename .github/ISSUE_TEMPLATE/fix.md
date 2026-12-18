@@ -2,7 +2,7 @@
 name: "🐛 Bug fix"
 about: 버그 리포트 및 수정
 title: "[fix] "
-labels: fix
+type: Bug
 assignees: ''
 ---
 
