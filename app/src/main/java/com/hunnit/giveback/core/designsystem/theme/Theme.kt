@@ -1,4 +1,4 @@
-package com.hunnit.giveback.core.ui.theme
+package com.hunnit.giveback.core.designsystem.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
