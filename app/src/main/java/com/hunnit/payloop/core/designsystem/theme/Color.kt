@@ -1,4 +1,4 @@
-package com.hunnit.giveback.core.designsystem.theme
+package com.hunnit.payloop.core.designsystem.theme
 
 import androidx.compose.ui.graphics.Color
 

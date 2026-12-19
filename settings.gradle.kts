@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "GiveBack"
+rootProject.name = "PayLoop"
 include(":app")
