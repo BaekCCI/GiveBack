@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.hunnit.giveback"
+    namespace = "com.hunnit.payloop"
     compileSdk {
         version =
             release(37) {
@@ -13,7 +13,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.hunnit.giveback"
+        applicationId = "com.hunnit.payloop"
         minSdk = 28
         targetSdk = 36
         versionCode = 1
