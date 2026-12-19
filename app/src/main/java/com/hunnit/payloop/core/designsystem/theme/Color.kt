@@ -2,10 +2,27 @@ package com.hunnit.payloop.core.designsystem.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+val Primary = Color(0xFF3182F6)
+val OnPrimary = Color(0xFFFFFFFF)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val Income = Color(0xFF1B64DA)
+val IncomeContainer = Color(0xFFE8F3FF)
+val Expense = Color(0xFFE42939)
+val ExpenseContainer = Color(0xFFFFEEEE)
+
+val OnSurface = Color(0xFF191F28)
+val OnSurfaceVariant = Color(0xFF8B95A1)
+val Placeholder = Color(0xFFB0B8C1)
+
+val Outline = Color(0xFFE5E8EB)
+val OutlineVariant = Color(0xFFF2F4F6)
+val OnOutlineVariant = Color(0xFF4E5968)
+
+val Surface = Color(0xFFF2F4F6)
+val SurfaceContainerLow = Color(0xFFFFFFFF)
+val SurfaceContainerHighest = Color(0xFFF9FAFB)
+
+val InverseSurface = Color(0xFF191F28)
+val InverseOnSurface = Color(0xFFFFFFFF)
+
+val Scrim = Color(0x66000000)
