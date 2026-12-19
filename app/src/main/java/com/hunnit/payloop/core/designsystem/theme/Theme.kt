@@ -7,31 +7,33 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 
-private val LightColorScheme = lightColorScheme(
-    primary = Primary,
-    onPrimary = OnPrimary,
-    background = Surface,
-    surface = Surface,
-    onSurface = OnSurface,
-    onSurfaceVariant = OnSurfaceVariant,
-    surfaceContainerLow = SurfaceContainerLow,
-    surfaceContainerHighest = SurfaceContainerHighest,
-    outline = Outline,
-    outlineVariant = OutlineVariant,
-    inverseSurface = InverseSurface,
-    inverseOnSurface = InverseOnSurface,
-    scrim = Scrim
-)
+private val LightColorScheme =
+    lightColorScheme(
+        primary = Primary,
+        onPrimary = OnPrimary,
+        background = Surface,
+        surface = Surface,
+        onSurface = OnSurface,
+        onSurfaceVariant = OnSurfaceVariant,
+        surfaceContainerLow = SurfaceContainerLow,
+        surfaceContainerHighest = SurfaceContainerHighest,
+        outline = Outline,
+        outlineVariant = OutlineVariant,
+        inverseSurface = InverseSurface,
+        inverseOnSurface = InverseOnSurface,
+        scrim = Scrim,
+    )
 
-private val DarkColorScheme = darkColorScheme(
-    primary = Primary,
-    onPrimary = OnPrimary
-)
+private val DarkColorScheme =
+    darkColorScheme(
+        primary = Primary,
+        onPrimary = OnPrimary,
+    )
 
 @Composable
 fun PayLoopTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    content: @Composable () -> Unit
+    content: @Composable () -> Unit,
 ) {
     val colorScheme = if (darkTheme) DarkColorScheme else LightColorScheme
 
@@ -40,7 +42,7 @@ fun PayLoopTheme(
             colorScheme = colorScheme,
             typography = Typography,
             shapes = PayLoopShapes,
-            content = content
+            content = content,
         )
     }
 }

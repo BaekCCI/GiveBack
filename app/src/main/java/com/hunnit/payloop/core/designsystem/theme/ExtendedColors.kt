@@ -12,13 +12,14 @@ data class PayLoopExtendedColors(
     val onOutlineVariant: Color,
 )
 
-val DefaultExtendedColors = PayLoopExtendedColors(
-    income = Income,
-    incomeContainer = IncomeContainer,
-    expense = Expense,
-    expenseContainer = ExpenseContainer,
-    placeholder = Placeholder,
-    onOutlineVariant = OnOutlineVariant,
-)
+val DefaultExtendedColors =
+    PayLoopExtendedColors(
+        income = Income,
+        incomeContainer = IncomeContainer,
+        expense = Expense,
+        expenseContainer = ExpenseContainer,
+        placeholder = Placeholder,
+        onOutlineVariant = OnOutlineVariant,
+    )
 
 val LocalPayLoopExtendedColors = staticCompositionLocalOf { DefaultExtendedColors }
